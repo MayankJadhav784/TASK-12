@@ -1,0 +1,64 @@
+ Task 12: Power BI - Data Transformation using Power Query
+
+ Dataset
+- HR Analytics
+
+ Objective
+Perform data cleaning and transformation in Power Query, then build a small dashboard with 2–3 visuals to demonstrate insights.
+
+
+
+ Steps Performed in Power Query
+
+1. Imported Dataset
+   - Loaded 'HR_Analytics.csv' into Power BI.
+
+2.Promoted Headers
+   - Ensured column names were correctly recognized.
+
+3. Removed Unwanted Columns
+   - Dropped fields not useful for analysis (e.g., Employee Number, Over18, Employee Count).
+
+4. Renamed Columns
+   - Standardized names for clarity (e.g., Job Role - Job Role, Monthly Income → Monthly Income).
+
+5. Handled Missing Values
+   - Removed blank rows.
+   - Replaced nulls in numeric fields with averages.
+
+6. Changed Data Types
+   - Age - Whole Number
+   - Monthly Income - Decimal
+   - Attrition - Text
+   - Hire Date (if present) - Date
+
+7. **Created Conditional Columns**
+   - Age Group: '<25 = Young', '25–40 = Mid', '>40 = Senior'
+   - Salary Slab: '<30k = Low', '30k–60k = Medium',' >60k = High'
+
+8. Applied & Loaded
+   - Closed Power Query and loaded the transformed dataset into Power BI.
+
+
+
+ Visuals Created
+
+ 1. Bar Chart — Employee Count by Age Group
+- X-axis: Age Group  
+- Y-axis: Count of Employees   
+- Insight: Shows workforce distribution. Majority employees fall in the Mid (25–40) category.
+
+ 2. Pie Chart — Salary Band Distribution
+- Legend: Salary Slab  
+- Values: Employee Count  
+- Insight: Reveals compensation spread. Most employees are in the Medium salary band.
+
+ 3. Column Chart — Attrition by Department
+- X-axis: Department  
+- Y-axis: Attrition Count  
+- Insight: Highlights departments with higher turnover. Sales shows the highest attrition rate.
+
+
+
+
+
